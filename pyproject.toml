@@ -8,8 +8,8 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "mediapipe>=1.2.3",
-    "opencv-python>=5.1.0.95",
+    "mediapipe==0.10.21",  # newer releases removed mp.solutions.hands
+    "opencv-python>=4.10,<5",  # 0.10.21 needs numpy<2
 ]
 
 [project.scripts]
